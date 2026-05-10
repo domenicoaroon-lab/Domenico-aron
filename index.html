@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Domênico Aron</title>
+    <link rel="stylesheet" href="Estilo.css">
+</head>
+
+<body>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><button id="toggle-theme">Trocar Tema</button></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="sobre" class="section">
+            <h1>Sobre Mim</h1>
+            <p>Olá! Me chamo Domênico, tenho 33 anos e atualmente estou cursando Tecnologia em Ciências de Dados na UNINTER.</p>
+            <p>Fora dos estudos, sou apaixonado por cinema, acompanho diversos filmes e séries, e também pratico boxe nas horas vagas.</p>
+        </section>
+
+        <section id="formacao" class="section">
+            <h2>Formação e Conhecimentos</h2>
+            <ul>
+                <li>Superior em Tecnologia em Ciências de Dados - UNINTER</li>
+                <li>Especialista em Suporte e Implantação do ERP CISSPoder</li>
+                <li>Conhecimento em Documentação Fiscal (NF-e, NFS-e e CFOP)</li>
+                <li>Rotinas de Varejo e Logística de Dados</li>
+            </ul>
+        </section>
+
+        <section id="portfolio" class="section">
+            <h2>Projetos e Experiência</h2>
+            
+          
+            <div class="projeto">
+                <h3>01. Padronização de Impressão</h3>
+                <p>Criação de guias para configuração de impressoras Bematech, ajudando a agilizar o atendimento do suporte.</p>
+            </div>
+
+            <div class="projeto">
+                <h3>02. Monitoramento de Servidores</h3>
+                <p>Acompanhamento de logs e status para garantir que a sincronização entre as filiais e a matriz ocorra sem erros.</p>
+            </div>
+        </section>
+
+        <section id="contato" class="section">
+            <h2>Fale Comigo</h2>
+            <form id="form-contato">
+                <input type="text" id="nome" placeholder="Seu nome">
+                <input type="email" id="email" placeholder="Seu e-mail de contato">
+                <textarea id="mensagem" placeholder="Escreva sua mensagem aqui"></textarea>
+                <button type="submit">Enviar agora</button>
+            </form>
+            <div id="status-envio"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

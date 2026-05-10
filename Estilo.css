@@ -1,0 +1,59 @@
+/* Configurações Gerais */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Menu Fixo */
+#menu {
+    background: #333;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+#menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+/* Utilizando Flexbox para alinhamento sem frameworks externos */
+#menu a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+}
+/* Garantindo que o site funcione em diferentes dispositivos */
+.section {
+    padding: 100px 20px;
+    min-height: 80vh;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+input, textarea, button {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+/* Temas Dark/Light */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #f4f4f4;
+}
+
+body.dark-mode #menu {
+    background-color: #000;
+}
